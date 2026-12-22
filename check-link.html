@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ScamShield online safety awareness and scam prevention tools.">
+  <title>Check Link | ScamShield</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="script.js" defer></script>
+  <style>
+    body { background:#090d0b; color:#f9fafb; }
+    .nav-link { display:block; padding:.65rem .75rem; border-radius:.5rem; color:#d1d5db; }
+    .nav-link:hover { background:#1f2937; color:#34d399; }
+    .btn-primary { display:inline-flex; justify-content:center; border-radius:.75rem; background:#10b981; color:#052e22; font-weight:700; padding:.85rem 1.2rem; }
+    .btn-primary:hover { background:#34d399; }
+    .btn-secondary { display:inline-flex; justify-content:center; border:1px solid #4b5563; border-radius:.75rem; padding:.85rem 1.2rem; font-weight:600; }
+    .panel { background:#111a15; border:1px solid #29372f; border-radius:1rem; padding:1.5rem; }
+    .field { width:100%; margin-top:.5rem; border:1px solid #46534b; background:#080d0a; color:white; border-radius:.7rem; padding:.85rem; }
+    .field:focus { outline:2px solid #10b981; outline-offset:1px; }
+    .field-label { display:block; font-weight:600; }
+    .tool-card { display:flex; flex-direction:column; gap:.6rem; padding:1.25rem; border:1px solid #34443a; background:#111a15; border-radius:1rem; font-weight:700; }
+    .tool-card:hover { border-color:#10b981; }
+    .tool-card small { color:#9ca3af; font-weight:400; }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+<header class="sticky top-0 z-50 border-b border-gray-800 bg-[#090d0b]/95 backdrop-blur">
+  <div class="mx-auto max-w-7xl px-5 py-4 flex items-center justify-between gap-4">
+    <a href="index.html" class="text-2xl font-extrabold tracking-tight"><span class="text-emerald-400">Scam</span>Shield<span class="text-emerald-400">.</span></a>
+    <nav class="hidden md:flex items-center gap-1"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="check-link.html">Check Link</a><a class="nav-link" href="check-phone.html">Check Phone</a><a class="nav-link" href="check-seller.html">Check Seller</a><a class="nav-link" href="report-scam.html">Report Scam</a><a class="nav-link" href="scam-alerts.html">Scam Alerts</a><a class="nav-link" href="contact.html">Contact</a><a class="nav-link" href="admin-dashboard.html">Admin</a></nav>
+    <button id="menu-btn" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden rounded-lg border border-gray-700 px-3 py-2 text-2xl text-white">☰</button>
+  </div>
+  <nav id="mobile-menu" class="hidden md:hidden flex-col gap-1 border-t border-gray-800 bg-[#090d0b] px-5 py-4" aria-label="Mobile navigation">
+    <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="about.html">About</a><a class="nav-link" href="check-link.html">Check Link</a><a class="nav-link" href="check-phone.html">Check Phone</a><a class="nav-link" href="check-seller.html">Check Seller</a><a class="nav-link" href="report-scam.html">Report Scam</a><a class="nav-link" href="scam-alerts.html">Scam Alerts</a><a class="nav-link" href="contact.html">Contact</a><a class="nav-link" href="admin-dashboard.html">Admin Dashboard</a>
+  </nav>
+</header>
+<main class="flex-1">
+<section class="mx-auto max-w-3xl px-6 py-16"><p class="text-emerald-400 font-semibold">LINK SAFETY</p><h1 class="mt-3 text-4xl font-extrabold">Review a suspicious link</h1><p class="mt-4 text-gray-300">Enter a URL to check its format and see basic warning signs. This does not scan the website or prove whether it is safe.</p>
+<form id="link-check-form" class="mt-8 panel space-y-4"><label class="block font-semibold" for="link-input">Website address</label><input id="link-input" class="field" type="text" placeholder="https://example.com" required><button class="btn-primary" type="submit">Review link</button><div id="link-result" class="hidden rounded-xl p-4" aria-live="polite"></div></form>
+<div class="mt-8 panel"><h2 class="text-xl font-bold">Warning signs to look for</h2><ul class="mt-3 list-disc pl-6 text-gray-300 space-y-2"><li>Misspelled or unusual domain names.</li><li>Unexpected requests for passwords, OTPs or bank details.</li><li>Pressure to act immediately or claim a prize.</li><li>Links sent by unknown people or unexpected messages.</li></ul></div></section>
+</main>
+<footer class="border-t border-gray-800 bg-[#070a08]">
+  <div class="mx-auto max-w-7xl px-6 py-8 flex flex-col sm:flex-row justify-between gap-4 text-sm text-gray-400">
+    <p>© <span data-current-year></span> ScamShield. Online safety awareness.</p>
+    <div class="flex flex-wrap gap-4"><a href="about.html">About</a><a href="scam-alerts.html">Safety alerts</a><a href="contact.html">Contact</a></div>
+  </div>
+</footer>
+</body>
+</html>
